@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Prajwal S — AI/ML Engineer">
+  <defs>
+    <radialGradient id="glow" cx="82%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#3B82F6" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0A0A0B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#60A5FA" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#27272A" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+    <mask id="gridFade">
+      <radialGradient id="fadeGrad" cx="68%" cy="40%" r="65%">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+        <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+      </radialGradient>
+      <rect width="1200" height="280" fill="url(#fadeGrad)" />
+    </mask>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="280" rx="14" fill="#0A0A0B" />
+  <rect width="1200" height="280" rx="14" fill="url(#glow)" />
+  <rect width="1200" height="280" rx="14" fill="url(#grid)" mask="url(#gridFade)" />
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="13.5" fill="none" stroke="#27272A" />
+
+  <!-- Subtle Right-Side Pipeline Topology Graphic -->
+  <g transform="translate(760, 56)" opacity="0.92">
+    <line x1="90" y1="30" x2="290" y2="30" stroke="#27272A" stroke-width="1.5" />
+    <line x1="190" y1="30" x2="190" y2="86" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.5" />
+    <line x1="90" y1="142" x2="290" y2="142" stroke="#27272A" stroke-width="1.5" />
+    <line x1="190" y1="86" x2="190" y2="142" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.5" />
+
+    <!-- Top Node Row -->
+    <rect x="18" y="10" width="124" height="40" rx="8" fill="#111214" stroke="#27272A" />
+    <text x="80" y="34" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">HYBRID RAG</text>
+
+    <rect x="238" y="10" width="124" height="40" rx="8" fill="#111214" stroke="#27272A" />
+    <text x="300" y="34" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">MILVUS DB</text>
+
+    <!-- Center Highlight Node -->
+    <rect x="112" y="66" width="156" height="40" rx="8" fill="#151619" stroke="#3B82F6" stroke-opacity="0.65" />
+    <circle cx="132" cy="86" r="3.5" fill="#60A5FA" />
+    <text x="198" y="90" fill="#F5F5F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" text-anchor="middle">LLM ORCHESTRATION</text>
+
+    <!-- Bottom Node Row -->
+    <rect x="18" y="122" width="124" height="40" rx="8" fill="#111214" stroke="#27272A" />
+    <text x="80" y="146" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">LLM GUARD</text>
+
+    <rect x="238" y="122" width="124" height="40" rx="8" fill="#111214" stroke="#27272A" />
+    <text x="300" y="146" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">DEEPEVAL</text>
+  </g>
+
+  <!-- Status Eyebrow -->
+  <g transform="translate(64, 62)">
+    <rect width="236" height="26" rx="13" fill="#111214" stroke="#27272A" />
+    <circle cx="16" cy="13" r="3.5" fill="#60A5FA" />
+    <text x="29" y="17" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.1">BENGALURU · AI/ML ENGINEER</text>
+  </g>
+
+  <!-- Main Name & Subtitle -->
+  <text x="64" y="152" fill="#F5F5F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.8">Prajwal S</text>
+  <rect x="64" y="174" width="320" height="1.5" fill="url(#accentLine)" />
+  <text x="64" y="210" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Building production Generative AI, hybrid RAG &amp; AI safety systems.</text>
+  <text x="64" y="238" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">portfolio-prajwalxai.vercel.app  ·  NetAnalytiks Technologies</text>
+</svg>
