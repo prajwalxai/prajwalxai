@@ -207,18 +207,8 @@ Employee Query / DAG Trigger → LangGraph Agents → CoT LLM Engine → RabbitM
 
 <div align="left">
   <img
-    src="https://streak-stats.demolab.com/?user=prajwalxai&background=0A0A0B&border=27272A&stroke=27272A&ring=3B82F6&fire=60A5FA&currStreakNum=F5F5F5&currStreakLabel=60A5FA&sideNums=F5F5F5&sideLabels=A1A1AA&dates=71717A&border_radius=10"
+    src="https://streak-stats.demolab.com/?user=prajwalxai&background=0A0A0B&border=27272A&stroke=27272A&ring=3B82F6&fire=60A5FA&currStreakNum=F5F5F5&currStreakLabel=60A5FA&sideNums=F5F5F5&sideLabels=A1A1AA&dates=71717A&border_radius=10&card_width=520"
     alt="Prajwal S Contribution Streak"
-  />
-</div>
-
-<br />
-
-<div align="left">
-  <img
-    width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=prajwalxai&bg_color=0A0A0B&color=A1A1AA&line=3B82F6&point=60A5FA&area=true&area_color=1D4ED8&hide_border=false&custom_title=Contribution%20Activity"
-    alt="Prajwal S Contribution Activity Graph"
   />
 </div>
 
